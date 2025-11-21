@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddItemActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/arrow_left"
+                android:contentDescription="back"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="8dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Item"
+                android:textColor="@color/black"
+                android:textSize="40sp"
+                app:layout_constraintStart_toEndOf="@+id/backButton"
+                app:layout_constraintTop_toTopOf="@+id/backButton"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <EditText
+                android:id="@+id/foodName"
+                android:layout_width="0dp"
+                android:layout_height="57dp"
+                android:hint="Enter Food Name"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/edit_text"
+                android:paddingLeft="15dp"
+                android:elevation="5dp"
+                android:textSize="20sp"
+                android:inputType="text"
+                android:outlineSpotShadowColor="@color/textColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textView"/>
+
+            <EditText
+                android:id="@+id/foodPrice"
+                android:layout_width="0dp"
+                android:layout_height="57dp"
+                android:hint="Enter Food Price"
+                android:background="@drawable/edit_text"
+                android:paddingLeft="15dp"
+                android:layout_marginTop="24dp"
+                android:elevation="5dp"
+                android:textSize="20sp"
+                android:inputType="text"
+                android:outlineSpotShadowColor="@color/textColor"
+                app:layout_constraintEnd_toEndOf="@id/foodName"
+                app:layout_constraintStart_toStartOf="@id/foodName"
+                app:layout_constraintTop_toBottomOf="@id/foodName"/>
+
+           <TextView
+               android:id="@+id/selectImage"
+               android:layout_width="0dp"
+               android:layout_height="57dp"
+               android:text="Select Image"
+               android:drawableRight="@drawable/add_circle"
+               android:textColor="@color/black"
+               android:background="@drawable/edit_text"
+               app:layout_constraintStart_toStartOf="@+id/foodPrice"
+               app:layout_constraintEnd_toEndOf="@id/foodPrice"
+               app:layout_constraintTop_toBottomOf="@+id/foodPrice"
+               android:outlineSpotShadowColor="@color/textColor"
+               android:layout_marginTop="24dp"
+               android:paddingTop="20dp"
+               android:paddingLeft="10dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="15dp"
+                app:layout_constraintEnd_toEndOf="@+id/selectImage"
+                app:layout_constraintStart_toStartOf="@+id/selectImage"
+                app:layout_constraintTop_toBottomOf="@+id/selectImage">
+
+                <ImageView
+                    android:id="@+id/selectedImage"
+                    android:layout_width="175dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/add_image"
+                    android:scaleType="fitCenter"/>
+
+            </androidx.cardview.widget.CardView>
+
+       <TextView
+           android:id="@+id/textView11"
+           android:layout_width="match_parent"
+           android:layout_height="47dp"
+           android:text="Short Description"
+           android:textColor="@color/black"
+           app:layout_constraintStart_toStartOf="parent"
+           app:layout_constraintTop_toBottomOf="@id/cardView8"
+           android:layout_marginTop="16dp"
+           android:background="@drawable/edit_text"
+           android:layout_marginEnd="8dp"
+           android:layout_marginStart="8dp"
+           android:gravity="center_vertical"/>
+
+            <EditText
+                android:id="@+id/foodDescription"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit amet,
+consectetur adipiscing elit,
+sed do eiusmod tempor incididunt
+ut labore et dolore magna aliqua. Ut enim ad"
+                android:textColor="@color/black"
+                app:layout_constraintStart_toStartOf="@id/textView11"
+                app:layout_constraintEnd_toEndOf="@id/textView11"
+                app:layout_constraintTop_toBottomOf="@id/textView11"
+                app:layout_constraintHorizontal_bias="0.0"/>
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="match_parent"
+                android:layout_height="47dp"
+                android:text="Ingredients"
+                android:textColor="@color/black"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/foodDescription"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/edit_text"
+                android:layout_marginEnd="8dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"/>
+
+            <EditText
+                android:id="@+id/foodIngredients"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:text=" Noddle\n
+Salad\n
+Burger\n
+Herbal Pan Cake\n
+Momos"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/black"
+                app:layout_constraintStart_toStartOf="@id/textView12"
+                app:layout_constraintEnd_toEndOf="@id/textView12"
+                app:layout_constraintTop_toBottomOf="@id/textView12"
+                app:layout_constraintHorizontal_bias="0.0"/>
+
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/addItemButton"
+                android:layout_width="157dp"
+                android:layout_height="57dp"
+                android:text="Add Item"
+                android:background="@drawable/button_shape"
+                android:layout_marginStart="25dp"
+                android:layout_marginEnd="25dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginTop="8dp"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/foodIngredients"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
